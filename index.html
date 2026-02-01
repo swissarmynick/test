@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home • My Site</title>
+    <meta name="description" content="A simple, responsive homepage." />
+    <style>
+        :root{--bg:#f7fafc;--card:#fff;--accent:#2563eb;--muted:#6b7280}
+        *{box-sizing:border-box}
+        html,body{height:100%}
+        body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#0f172a;background:var(--bg);-webkit-font-smoothing:antialiased}
+        .site{max-width:1000px;margin:3rem auto;padding:1rem}
+        header{display:flex;align-items:center;justify-content:space-between;margin-bottom:2rem}
+        .brand{font-weight:700;color:var(--accent);font-size:1.25rem}
+        nav a{margin-left:1rem;color:var(--muted);text-decoration:none;font-weight:600}
+        .hero{background:linear-gradient(180deg,rgba(37,99,235,0.06),transparent);padding:2rem;border-radius:12px;display:grid;gap:1rem}
+        .hero h1{margin:0;font-size:1.75rem}
+        .hero p{margin:0;color:var(--muted)}
+        .cta{display:inline-block;margin-top:.75rem;padding:.6rem .95rem;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+        .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+        .card{background:var(--card);padding:1rem;border-radius:10px;box-shadow:0 1px 2px rgba(15,23,42,0.04)}
+        footer{margin-top:2rem;color:var(--muted);text-align:center;font-size:.9rem}
+        @media (max-width:520px){header{flex-direction:column;align-items:flex-start}nav a{margin-left:.5rem;margin-top:.5rem;display:inline-block}}
+    </style>
+</head>
+<body>
+    <div class="site">
+        <header>
+            <div class="brand">My Site</div>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero" role="region" aria-label="Introduction">
+                <div>
+                    <h1>Welcome to My Site</h1>
+                    <p>Your simple, responsive starter homepage template.</p>
+                    <a class="cta" href="#">Get started</a>
+                </div>
+            </section>
+
+            <section class="cards" aria-label="Features">
+                <article class="card">
+                    <h3>Fast</h3>
+                    <p style="margin:.5rem 0 0;color:var(--muted)">Lightweight and performant markup to get you started quickly.</p>
+                </article>
+                <article class="card">
+                    <h3>Accessible</h3>
+                    <p style="margin:.5rem 0 0;color:var(--muted)">Semantic elements and responsive layout for all devices.</p>
+                </article>
+                <article class="card">
+                    <h3>Customizable</h3>
+                    <p style="margin:.5rem 0 0;color:var(--muted)">Easy to tweak styles and structure to fit your project.</p>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            © <span id="year"></span> My Site — Built with simple HTML
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
